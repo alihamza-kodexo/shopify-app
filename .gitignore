@@ -1,5 +1,7 @@
 node_modules
 .DS_Store
+.env
+.env.local
 
 /.cache
 /build
@@ -11,8 +13,7 @@ node_modules
 /prisma/dev.sqlite-journal
 database.sqlite
 
-.env
-.env.*
+
 
 
 
